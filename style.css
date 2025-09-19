@@ -1,0 +1,82 @@
+/* Default styles (for larger screens) */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background: darkblue;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+}
+
+.content {
+    text-align: center;
+    padding: 20px;
+}
+
+.image-section {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.image-section img {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+    border-radius:25px;
+    
+}
+
+.footer {
+    background: darkblue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    bottom: 0;
+}
+
+/* 📱 Media Query for small screens (max width 768px) */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: row;
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .image-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image-section img {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 22px;
+        color: darkred;
+    }
+
+    body {
+        background-color: #f0f8ff;
+        /* light blue background */
+    }
+}
